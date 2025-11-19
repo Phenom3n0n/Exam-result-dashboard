@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 1rem;
+  font-family: Arial, sans-serif;
+  background: #f8f8fc;
+  color: #222;
+}
+
+/* Header */
+.header {
+  background: #2d4a9d;
+  color: #fff;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+}
+
+/* Student Info */
+.student-info {
+  background: #ffffff;
+  margin: 2rem;
+  padding: 1.5rem;
+  border: 0.1rem solid #ccc;
+  border-radius: 0.5rem;
+}
+
+/* Results Table */
+.results {
+  margin: 2rem;
+  background: #ffffff;
+  border-radius: 0.5rem;
+  border: 0.1rem solid #ccc;
+}
+
+.table-header,
+.table-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+
+.table-header {
+  background: #e6eaf7;
+  font-weight: bold;
+}
+
+.table-row {
+  border-top: 0.1rem solid #ccc;
+}
+
+.table-row:hover {
+  background: #f3f6ff;
+}
+
+/* Summary */
+.summary {
+  margin: 2rem;
+  background: #ffffff;
+  border: 0.1rem solid #ccc;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #2d4a9d;
+  color: #fff;
+  border-radius: 0.5rem;
+  margin: 2rem;
+}
+
+/* ----------- Responsive Screens ----------- */
+
+/* Tablets */
+@media screen and (max-width: 1024px) {
+  .results,
+  .summary,
+  .student-info {
+    margin: 1.5rem;
+    padding: 1rem;
+  }
+  .table-header,
+  .table-row {
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+  .table-header,
+  .table-row {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .results,
+  .summary,
+  .student-info {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .header {
+    font-size: 0.9rem;
+    padding: 1rem;
+  }
+}
